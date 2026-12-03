@@ -1,43 +1,43 @@
 {
-  "ytd_as_of": "2026-12-01",
-  "generated_at": "2026-12-02T12:05:28+00:00",
+  "ytd_as_of": "2026-12-02",
+  "generated_at": "2026-12-03T12:06:52+00:00",
   "source": "YCharts (MCP, cloud routine)",
   "benchmarks": [
     {
       "name": "S&P 500",
       "ticker": "SPYM",
       "dashName": "S&P 500",
-      "ytd": 0.093118
+      "ytd": 0.092741
     },
     {
       "name": "Dow",
       "ticker": "DIA",
       "dashName": "Dow",
-      "ytd": 0.07254
+      "ytd": 0.079807
     },
     {
       "name": "Nasdaq 100",
       "ticker": "QQQ",
       "dashName": "Nasdaq 100",
-      "ytd": 0.094342
+      "ytd": 0.088217
     },
     {
       "name": "U.S. Bonds",
       "ticker": "AGG",
       "dashName": "U.S. Bonds",
-      "ytd": -0.010199
+      "ytd": -0.010406
     },
     {
       "name": "U.S. Dollar",
       "ticker": "UUP",
       "dashName": "U.S. Dollar",
-      "ytd": 0.106548
+      "ytd": 0.108398
     },
     {
       "name": "Commodities",
       "ticker": "PDBC",
       "dashName": "Commodities",
-      "ytd": 0.34566
+      "ytd": 0.354717
     }
   ],
   "strategies": [
@@ -45,8 +45,8 @@
       "name": "Conservative",
       "group": "Core",
       "portfolio_id": 597220,
-      "ytd": 0.034169,
-      "prior_day": 0.00133,
+      "ytd": 0.034327,
+      "prior_day": 0.000153,
       "holdings": [
         {
           "ticker": "SGOV",
@@ -86,8 +86,8 @@
       "name": "Moderate",
       "group": "Core",
       "portfolio_id": 552644,
-      "ytd": 0.069388,
-      "prior_day": 0.002527,
+      "ytd": 0.070761,
+      "prior_day": 0.001284,
       "holdings": [
         {
           "ticker": "SGOV",
@@ -147,8 +147,8 @@
       "name": "Aggressive",
       "group": "Core",
       "portfolio_id": 597223,
-      "ytd": 0.090693,
-      "prior_day": 0.00348,
+      "ytd": 0.092626,
+      "prior_day": 0.001772,
       "holdings": [
         {
           "ticker": "VTI",
@@ -204,8 +204,8 @@
       "name": "Absolute Return Conservative",
       "group": "Absolute Return",
       "portfolio_id": 604837,
-      "ytd": 0.033662,
-      "prior_day": 0.000134,
+      "ytd": 0.033833,
+      "prior_day": 0.000165,
       "holdings": [
         {
           "ticker": "SGOV",
@@ -245,8 +245,8 @@
       "name": "Absolute Return Moderate",
       "group": "Absolute Return",
       "portfolio_id": 555767,
-      "ytd": 0.070593,
-      "prior_day": 0.001104,
+      "ytd": 0.071322,
+      "prior_day": 0.000681,
       "holdings": [
         {
           "ticker": "JPST",
@@ -306,8 +306,8 @@
       "name": "Absolute Return Moderate-Aggressive",
       "group": "Absolute Return",
       "portfolio_id": 604832,
-      "ytd": 0.086022,
-      "prior_day": 0.001654,
+      "ytd": 0.086765,
+      "prior_day": 0.000685,
       "holdings": [
         {
           "ticker": "JPST",
@@ -363,8 +363,8 @@
       "name": "All Tactical",
       "group": "Tactical",
       "portfolio_id": 1297251,
-      "ytd": 0.079962,
-      "prior_day": -0.000108,
+      "ytd": 0.080002,
+      "prior_day": 3.7e-05,
       "holdings": [
         {
           "ticker": "JPST",
@@ -396,8 +396,8 @@
       "name": "Macro",
       "group": "Tactical",
       "portfolio_id": 1729042,
-      "ytd": 0.12168,
-      "prior_day": 0.00362,
+      "ytd": 0.128215,
+      "prior_day": 0.005826,
       "holdings": [
         {
           "ticker": "IAK",
@@ -429,8 +429,8 @@
       "name": "Tax Conservative",
       "group": "Tax Sensitive",
       "portfolio_id": 1146887,
-      "ytd": 0.037848,
-      "prior_day": 0.003658,
+      "ytd": 0.039036,
+      "prior_day": 0.001144,
       "holdings": [
         {
           "ticker": "BOXX",
@@ -478,8 +478,8 @@
       "name": "Tax Moderate",
       "group": "Tax Sensitive",
       "portfolio_id": 1146880,
-      "ytd": 0.054154,
-      "prior_day": 0.004627,
+      "ytd": 0.05487,
+      "prior_day": 0.000679,
       "holdings": [
         {
           "ticker": "VTI",
@@ -527,8 +527,8 @@
       "name": "Tax Aggressive",
       "group": "Tax Sensitive",
       "portfolio_id": 1146891,
-      "ytd": 0.075176,
-      "prior_day": 0.005043,
+      "ytd": 0.075393,
+      "prior_day": 0.000202,
       "holdings": [
         {
           "ticker": "VTI",
@@ -568,8 +568,8 @@
       "name": "IA3 High Income",
       "group": "IA3",
       "portfolio_id": 1589463,
-      "ytd": 0.031455,
-      "prior_day": -6.3e-05,
+      "ytd": 0.031518,
+      "prior_day": 6.1e-05,
       "holdings": [
         {
           "ticker": "GBIL",
@@ -601,8 +601,8 @@
       "name": "IA3 Cash Management",
       "group": "IA3",
       "portfolio_id": 1589508,
-      "ytd": 0.034271,
-      "prior_day": -2.2e-05,
+      "ytd": 0.034337,
+      "prior_day": 6.4e-05,
       "holdings": [
         {
           "ticker": "BIL",
@@ -634,8 +634,8 @@
       "name": "Small Account Conservative",
       "group": "Small Account",
       "portfolio_id": 1147169,
-      "ytd": 0.033107,
-      "prior_day": -0.004573,
+      "ytd": 0.032621,
+      "prior_day": -0.000531,
       "holdings": [
         {
           "ticker": "M:FEPIX",
@@ -659,8 +659,8 @@
       "name": "Small Account Moderate",
       "group": "Small Account",
       "portfolio_id": 1147166,
-      "ytd": 0.050081,
-      "prior_day": -0.001314,
+      "ytd": 0.049855,
+      "prior_day": -0.000251,
       "holdings": [
         {
           "ticker": "SHV",
@@ -684,8 +684,8 @@
       "name": "Small Account Aggressive",
       "group": "Small Account",
       "portfolio_id": 1147172,
-      "ytd": 0.06513,
-      "prior_day": 0.002295,
+      "ytd": 0.065163,
+      "prior_day": 1.8e-05,
       "holdings": [
         {
           "ticker": "SHV",
@@ -711,8 +711,8 @@
       "name": "Core Stock",
       "group": "Standard · Equity",
       "portfolio_id": 548985,
-      "ytd": 0.1013,
-      "prior_day": 0.00925,
+      "ytd": 0.101572,
+      "prior_day": 0.000247,
       "holdings": [
         {
           "ticker": "VTI",
@@ -724,8 +724,8 @@
       "name": "Tactical Stock L/S",
       "group": "Standard · Equity",
       "portfolio_id": 1141466,
-      "ytd": 0.071096,
-      "prior_day": -7.3e-05,
+      "ytd": 0.071198,
+      "prior_day": 9.5e-05,
       "holdings": [
         {
           "ticker": "MINT",
@@ -755,7 +755,7 @@
       "group": "Standard · Equity",
       "portfolio_id": 1141467,
       "ytd": 0.07003,
-      "prior_day": -0.000326,
+      "prior_day": 0.0,
       "holdings": [
         {
           "ticker": "JPST",
@@ -767,8 +767,8 @@
       "name": "Defined Risk",
       "group": "Standard · Equity",
       "portfolio_id": 1145523,
-      "ytd": 0.026711,
-      "prior_day": 0.007124,
+      "ytd": 0.027249,
+      "prior_day": 0.000524,
       "holdings": [
         {
           "ticker": "SFLR",
@@ -780,8 +780,8 @@
       "name": "Big Picture L/S (SPHB/USMV)",
       "group": "Standard · Macro",
       "portfolio_id": 1184181,
-      "ytd": 0.117302,
-      "prior_day": 0.000587,
+      "ytd": 0.124293,
+      "prior_day": 0.006257,
       "holdings": [
         {
           "ticker": "USMV",
@@ -793,8 +793,8 @@
       "name": "Bond Duration L/S (XLK/XLE)",
       "group": "Standard · Macro",
       "portfolio_id": 1271763,
-      "ytd": 0.23166,
-      "prior_day": 0.013983,
+      "ytd": 0.242398,
+      "prior_day": 0.008718,
       "holdings": [
         {
           "ticker": "XLE",
@@ -806,8 +806,8 @@
       "name": "Dollar L/S (IAK/GDX)",
       "group": "Standard · Macro",
       "portfolio_id": 1195046,
-      "ytd": 0.090095,
-      "prior_day": -0.011568,
+      "ytd": 0.097996,
+      "prior_day": 0.007248,
       "holdings": [
         {
           "ticker": "IAK",
@@ -819,8 +819,8 @@
       "name": "Economic Regime",
       "group": "Standard · Macro",
       "portfolio_id": 1962097,
-      "ytd": 0.164578,
-      "prior_day": 0.007777,
+      "ytd": 0.165768,
+      "prior_day": 0.001022,
       "holdings": [
         {
           "ticker": "SPLV",
@@ -837,7 +837,7 @@
       "group": "Standard · Alternatives & Bonds",
       "portfolio_id": 1145687,
       "ytd": 0.004818,
-      "prior_day": -0.008274,
+      "prior_day": 0.0,
       "holdings": [
         {
           "ticker": "BIL",
@@ -850,7 +850,7 @@
       "group": "Standard · Alternatives & Bonds",
       "portfolio_id": 1146127,
       "ytd": 0.22689,
-      "prior_day": 0.01944,
+      "prior_day": 0.0,
       "holdings": [
         {
           "ticker": "BIL",
@@ -862,8 +862,8 @@
       "name": "Dollar",
       "group": "Standard · Alternatives & Bonds",
       "portfolio_id": 1146153,
-      "ytd": -0.011761,
-      "prior_day": -0.004438,
+      "ytd": -0.010719,
+      "prior_day": 0.001055,
       "holdings": [
         {
           "ticker": "BNDX",
@@ -875,8 +875,8 @@
       "name": "Core Bond 1",
       "group": "Standard · Alternatives & Bonds",
       "portfolio_id": 548980,
-      "ytd": -0.0125,
-      "prior_day": 0.000129,
+      "ytd": -0.012303,
+      "prior_day": 0.0002,
       "holdings": [
         {
           "ticker": "SGOV",
@@ -888,8 +888,8 @@
       "name": "Tax Core Stock",
       "group": "Tax Sensitive · Equity",
       "portfolio_id": 1146835,
-      "ytd": 0.11207,
-      "prior_day": 0.007852,
+      "ytd": 0.112803,
+      "prior_day": 0.000659,
       "holdings": [
         {
           "ticker": "VTI",
@@ -905,8 +905,8 @@
       "name": "Tax Tactical Stock",
       "group": "Tax Sensitive · Equity",
       "portfolio_id": 1146853,
-      "ytd": 0.000571,
-      "prior_day": 0.006634,
+      "ytd": -0.000668,
+      "prior_day": -0.001238,
       "holdings": [
         {
           "ticker": "PTNQ",
@@ -922,8 +922,8 @@
       "name": "Tax Tactical Stock L/S",
       "group": "Tax Sensitive · Equity",
       "portfolio_id": 1146860,
-      "ytd": 0.067593,
-      "prior_day": -0.000417,
+      "ytd": 0.068225,
+      "prior_day": 0.000592,
       "holdings": [
         {
           "ticker": "JMST",
@@ -935,8 +935,8 @@
       "name": "Tax Var Rate Preferred",
       "group": "Tax Sensitive · Fixed Income",
       "portfolio_id": 1534983,
-      "ytd": -0.010667,
-      "prior_day": 0.012218,
+      "ytd": -0.003936,
+      "prior_day": 0.006803,
       "holdings": [
         {
           "ticker": "PFFV",
@@ -948,8 +948,8 @@
       "name": "Tax Core Bond BOXX",
       "group": "Tax Sensitive · Fixed Income",
       "portfolio_id": 1277723,
-      "ytd": 0.036316,
-      "prior_day": -0.000168,
+      "ytd": 0.036446,
+      "prior_day": 0.000126,
       "holdings": [
         {
           "ticker": "BOXX",
@@ -961,8 +961,8 @@
       "name": "Tax Int-Term Muni 1",
       "group": "Tax Sensitive · Fixed Income",
       "portfolio_id": 1277725,
-      "ytd": -0.008967,
-      "prior_day": -0.009962,
+      "ytd": -0.005065,
+      "prior_day": 0.003937,
       "holdings": [
         {
           "ticker": "MMIN",
